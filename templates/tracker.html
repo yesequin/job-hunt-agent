@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Hunt HQ</title><meta name="claude:viewport-fit-sides" content="cover"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"><script id="save-data" type="application/json">{"version": 2, "player": "", "lookingFor": "", "huntEnds": "", "nextTicket": 1, "projects": [], "tickets": [], "activity": []}</script><style>
+:root{--bg:#FBFAF7;--card:#FFFFFF;--ink:#15171C;--muted:#6B6E76;--faint:#A9ACB3;--line:#E8E6E0;--soft:#F3F2EE;--apply:#2F5BFF;--apply-t:#E5EBFF;--reach:#12B76A;--reach-t:#DDF5EA;--follow:#1BA6C9;--follow-t:#DDF2F8;--interview:#0B7A5C;--deep:#0E2A3D;--win:#12B76A;--late:#C2362B;--late-t:#FDECEC;--display:"Inter Tight","Inter",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,sans-serif;color-scheme:light}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-bottom:60px;display:grid;gap:20px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.logo{font-family:var(--display);font-weight:800;font-size:26px;letter-spacing:-.03em;display:flex;align-items:center;gap:6px}.logo svg{width:18px;height:18px}
+.top-r{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.copy,.linkbtn{font:inherit;font-size:12px;font-weight:600;color:var(--muted);background:0 0;border:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:4px}.copy:hover,.linkbtn:hover{color:var(--ink)}
+button:focus-visible,[tabindex]:focus-visible,a:focus-visible{outline:3px solid var(--apply);outline-offset:3px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px 26px;min-width:0}
+@media(max-width:520px){.card{padding:20px 16px;border-radius:20px}}
+.card h2{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:-.03em;margin:0}
+.ch{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.lockin{text-align:center;padding-block:18px 6px}
+.lockin h1{font-family:var(--display);font-weight:800;font-size:clamp(64px,13vw,150px);line-height:.85;letter-spacing:-.05em;margin:0;background:linear-gradient(90deg,var(--apply),var(--follow),var(--reach));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lockin p{font-family:var(--display);font-weight:700;font-size:clamp(20px,2.6vw,28px);letter-spacing:-.02em;margin:12px 0 0}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:20px}@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.pipe .big{font-family:var(--display);font-weight:800;font-size:clamp(72px,10vw,112px);line-height:.85;letter-spacing:-.05em;font-variant-numeric:tabular-nums;margin:12px 0 10px}
+.pipe .big small{font-size:.22em;letter-spacing:0;color:var(--muted);font-weight:600;margin-left:8px}
+.pipe p{margin:0;font-size:16px;color:var(--muted)}.pipe p b{color:var(--ink)}.pipe p b.red{color:var(--late)}
+.counts{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.hunt{display:inline-flex;margin-top:14px;font-size:13px;font-weight:600;background:var(--soft);border-radius:999px;padding:6px 12px;color:var(--muted)}
+.streak .n{display:flex;align-items:baseline;gap:10px;margin:12px 0 16px}.streak .n b{font-family:var(--display);font-weight:800;font-size:clamp(64px,9vw,96px);line-height:.85;letter-spacing:-.05em}.streak .n span{font-size:16px;color:var(--muted);font-weight:600}.streak .n svg{width:34px;height:34px;align-self:center}
+.dots{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;max-width:340px;text-align:center}.dots small{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.08em}
+.dot{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--faint);font-size:11px;font-weight:700}.dot.on{background:var(--ink);color:#fff}.dot.today{background:var(--win);color:#fff;box-shadow:0 0 0 4px var(--reach-t)}.dot.miss{background:#fff;border:1.5px dashed var(--faint)}.dot.off{background:0 0;color:var(--faint);border:1.5px solid var(--line)}.dot svg{width:45%;height:45%}
+.streak .rule{margin:14px 0 0;font-size:13px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap;background:var(--soft);color:var(--ink)}
+.st-New{background:var(--soft);color:var(--ink)}.st-Preparing{background:var(--follow-t);color:#0f7891}.st-Applied{background:var(--apply-t);color:var(--apply)}.st-Interviewing{background:var(--win);color:#fff}.st-Offer{background:var(--ink);color:#fff}.st-Hired{background:linear-gradient(90deg,#5fe3a1,var(--win));color:#fff}.st-Rejected,.st-No.response,.st-Discarded,.st-closed{background:var(--soft);color:var(--muted)}
+.ts-Done{background:var(--reach-t);color:#0b7a47}.ts-Skipped{background:var(--soft);color:var(--muted)}.ts-In{background:var(--follow-t);color:#0f7891}.ts-To{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.due-groups{display:grid;gap:18px}
+.due-groups h3{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.due-groups h3.red{color:var(--late)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:78px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.tl li:first-child{border-top:0}
+.tl .d{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:600;white-space:nowrap}
+.tl .late .d{color:var(--late)}
+.tl li.late{background:linear-gradient(90deg,var(--late-t),transparent 60%)}
+.tl .w b{display:block;font-weight:700}.tl .w button{font:inherit;font-size:13px;color:var(--muted);background:0 0;border:0;padding:0;cursor:pointer;text-align:left}.tl .w button:hover{color:var(--ink);text-decoration:underline}
+.skill{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;font-weight:600;background:var(--soft);border-radius:8px;padding:3px 8px;white-space:nowrap}
+@media(max-width:520px){.tl li{grid-template-columns:62px 1fr}.tl li .skill{grid-column:2;justify-self:start}}
+.board-wrap{overflow-x:auto;padding-bottom:6px}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(148px,1fr);gap:8px;min-width:min-content}
+.col{background:var(--soft);border-radius:16px;padding:10px 8px;display:grid;gap:10px;align-content:start;min-height:120px}
+.col-h{display:flex;justify-content:space-between;align-items:center;padding:2px 4px}
+.col-h b{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.col-h span{font-family:var(--display);font-weight:800;font-size:16px}
+.col .none{font-size:13px;color:var(--faint);padding:4px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:8px;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.pc:hover{border-color:var(--faint)}.pc.sel{box-shadow:0 0 0 2px var(--ink)}
+.pc small{color:var(--muted);font-weight:600;font-size:12px;display:block}
+.pc b{font-family:var(--display);font-weight:700;font-size:15px;line-height:1.25;display:block}
+.pc .facts{display:flex;flex-wrap:wrap;gap:4px}.pc .facts span{font-size:11px;font-weight:700;background:var(--soft);border-radius:999px;padding:2px 8px}
+.pc .nx{font-size:12px;color:var(--muted)}.pc .nx.late{color:var(--late);font-weight:700}
+.pc a{font-size:12px;font-weight:700;color:var(--apply);text-decoration:none}.pc a:hover{text-decoration:underline}
+.detail{display:grid;gap:18px}
+.dh2{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap}
+.dh2 h2 small{display:block;font-family:var(--body);font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0}
+.facts2{display:flex;flex-wrap:wrap;gap:6px}.facts2 span{font-size:12px;font-weight:600;background:var(--soft);border-radius:999px;padding:4px 10px}.facts2 span.warn{background:var(--late-t);color:#9B2C2C}
+.detail p{margin:0;font-size:14px;color:var(--muted)}.detail p b{color:var(--ink)}
+.golink{display:inline-flex;align-items:center;gap:6px;background:var(--apply);color:#fff;font-weight:700;font-size:14px;text-decoration:none;padding:9px 16px;border-radius:999px}.golink:hover{filter:brightness(1.08)}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:680px}
+th{text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:0 10px 10px}
+td{padding:11px 10px;border-top:1px solid var(--line);vertical-align:top}
+td.num{color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}td.num.late{color:var(--late);font-weight:700}
+td small{display:block;color:var(--muted);font-size:12px}
+.hist{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hist li{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted)}.hist li+li::before{content:"→";color:var(--faint)}
+.nav{display:flex;gap:8px;align-items:center}.nav span{font-weight:700;min-width:120px;text-align:center}
+.nav button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font:inherit;font-weight:700}.nav button:disabled{opacity:.35;cursor:default}
+.cal-wrap{overflow-x:auto}.cal{display:grid;grid-template-columns:repeat(7,minmax(110px,1fr));gap:10px;min-width:800px}
+.day{border-radius:18px;background:var(--soft);padding:14px;display:grid;gap:10px;align-content:start;min-height:150px}.day.today{background:#fff;box-shadow:0 0 0 2px var(--ink)}.day.future{opacity:.5}.day.wknd{background:repeating-linear-gradient(135deg,var(--soft) 0 8px,#efede8 8px 16px)}
+.day .dh{display:flex;justify-content:space-between;align-items:baseline}.day .dh b{font-size:12px;letter-spacing:.14em;color:var(--muted)}.day .dh span{font-family:var(--display);font-weight:800;font-size:26px;letter-spacing:-.03em}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{width:26px;height:26px;border-radius:50%;display:grid;place-items:center}.chip svg{width:14px;height:14px;color:#fff}
+.day .dp{font-family:var(--display);font-weight:800;font-size:18px;color:var(--win);margin-top:auto}.day .dp.z{color:var(--faint);font-weight:600;font-size:14px}
+.keyrow{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:13px;color:var(--muted);font-weight:600}.keyrow span{display:flex;align-items:center;gap:8px}.keyrow i{width:12px;height:12px;border-radius:50%}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}@media(max-width:900px){.two{grid-template-columns:1fr}}
+.feed{list-style:none;margin:0;padding:0;max-height:470px;overflow-y:auto}
+.feed li{display:grid;grid-template-columns:12px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:14px}.feed li:first-child{border-top:0}
+.feed i{width:12px;height:12px;border-radius:50%}.feed .w{font-weight:600}.feed .t{display:block;color:var(--muted);font-size:12px}
+.feed .k{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}.feed .k.done{color:var(--win)}
+.rules{margin:0;padding:0;list-style:none;display:grid;gap:14px;counter-reset:r}
+.rules li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;counter-increment:r}
+.rules li::before{content:counter(r);width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.rules b{display:block;font-weight:700}.rules span{color:var(--muted);font-size:14px}
+.empty{color:var(--muted);margin:0;font-size:14px}
+footer{color:var(--muted);font-size:13px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-check" viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c-4.4 0-7.5-3-7.5-7 0-4.5 4-6.5 4.5-11 2.8 1.6 4.2 4.3 3.8 6.6 1.2-.6 2.4-2.2 2.4-4 3.3 2.2 5.3 5.2 5.3 8.6 0 4-3.3 6.8-8.5 6.8z" fill="#12B76A"/><path d="M12 20.5c-2.2 0-3.5-1.5-3.5-3.3 0-2.2 2.1-2.9 2.6-5 1.8 1.1 4 2.7 4 5 0 1.8-1.2 3.3-3.1 3.3z" fill="#B8F5D6"/></symbol></svg>
+<div class="wrap">
+<div class="top"><div class="logo">Job Hunt HQ <svg viewBox="0 0 20 20"><path d="M5 15L15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="top-r"><span class="eyebrow" id="daysleft"></span><button class="copy" id="copy">Copy save code</button></div></div>
+<div class="lockin"><h1>LOCK IN</h1><p>You've got this.</p></div>
+<div class="hero">
+  <section class="card pipe"><span class="eyebrow" id="who"></span><div class="big"><span id="active">0</span><small>active jobs</small></div><p id="pipeline"></p><div class="counts" id="counts"></div><span class="hunt" id="hunt"></span></section>
+  <section class="card streak"><span class="eyebrow">Streak</span><div class="n"><svg><use href="#i-flame"/></svg><b id="streak">0</b><span>days</span></div><div class="dots" id="dots"></div><p class="rule">Finish at least one ticket every weekday. Weekends are optional.</p></section>
+</div>
+<section class="card"><div class="ch"><h2>Today</h2><span class="eyebrow" id="todaydate"></span></div><div class="due-groups" id="due"></div></section>
+<section class="card"><div class="ch"><h2>Board</h2><span class="eyebrow">Click a card for its tickets</span></div><div class="board-wrap"><div class="board" id="board"></div></div></section>
+<section class="card detail" id="detail" hidden></section>
+<section class="card"><div class="ch"><h2>Your week</h2><div class="nav"><button id="prev" aria-label="Previous week">←</button><span id="wk"></span><button id="nextwk" aria-label="Next week">→</button></div></div><div class="cal-wrap"><div class="cal" id="cal"></div></div><div class="keyrow" id="key"></div></section>
+<div class="two">
+  <section class="card"><div class="ch"><h2>Activity</h2></div><ul class="feed" id="feed"></ul></section>
+  <section class="card"><div class="ch"><h2>The rules</h2></div><ol class="rules">
+    <li><div><b>Finish one ticket every weekday</b><span>One completed ticket a day keeps your streak alive. Saturday and Sunday are yours to take off.</span></div></li>
+    <li><div><b>Miss a weekday and your streak resets</b><span>Your board stays as it is. Only the streak starts again.</span></div></li>
+    <li><div><b>Clear overdue tickets first</b><span>Red items in Today come before anything new.</span></div></li>
+    <li><div><b>Only mark done what actually happened</b><span>Plans don't count. A ticket is done when the thing is done.</span></div></li>
+    <li><div><b>Tell Claude, not the page</b><span>This page only shows your board. Say what you did (or run /track) and Claude updates it.</span></div></li>
+  </ol></section>
+</div>
+<footer>This page is read-only. Tell Claude what you did (or run /track) and it updates the board with scripts/board.py. Data lives in the save-data block of this file.</footer>
+</div>
+<textarea id="copy-fallback" aria-hidden="true" tabindex="-1" style="position:absolute;left:-9999px"></textarea>
+<script>
+let save = JSON.parse(document.getElementById("save-data").textContent);
+save.projects = save.projects || []; save.tickets = save.tickets || []; save.activity = save.activity || [];
+const ACTIVE = ["New", "Preparing", "Applied", "Interviewing", "Offer", "Hired"];
+const CLOSED = ["Rejected", "No response", "Discarded"];
+const OPEN = new Set(["To do", "In progress"]);
+const GROUPS = [
+  ["review", "Review", "#8A8FA0", ["review"]],
+  ["prep", "Materials", "var(--follow)", ["resume", "resume-check", "cover-letter", "form"]],
+  ["submit", "Applied", "var(--apply)", ["submit"]],
+  ["reach", "Outreach", "var(--reach)", ["contacts", "message"]],
+  ["follow", "Follow-up", "var(--deep)", ["follow-up"]],
+  ["interview", "Interview", "var(--interview)", ["interview-prep", "thank-you", "outcome"]],
+  ["other", "Other", "var(--faint)", ["other"]]
+];
+const GROUP_OF = {}; GROUPS.forEach(g => g[3].forEach(t => GROUP_OF[t] = g));
+const $ = id => document.getElementById(id);
+const DAY = 864e5;
+const toDate = s => new Date(s + "T12:00:00");
+const iso = d => { const z = new Date(d); return z.getFullYear() + "-" + String(z.getMonth()+1).padStart(2,"0") + "-" + String(z.getDate()).padStart(2,"0"); };
+const today = () => { const d = new Date(); d.setHours(12,0,0,0); return d; };
+const mondayOf = d => { const z = new Date(d); z.setHours(12,0,0,0); return new Date(z.getTime() - ((z.getDay()+6)%7)*DAY); };
+const isWknd = d => d.getDay() === 0 || d.getDay() === 6;
+const fmt = s => s ? toDate(s).toLocaleDateString("en-GB", {day:"numeric", month:"short"}) : "–";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+const PROJ = Object.fromEntries(save.projects.map(p => [p.id, p]));
+const TICK = Object.fromEntries(save.tickets.map(t => [t.id, t]));
+const isClosed = p => CLOSED.includes(p.status);
+const stCls = s => "st-" + (CLOSED.includes(s) ? "closed" : s);
+const tsCls = s => "ts-" + String(s).split(" ")[0];
+const openTickets = () => save.tickets.filter(t => OPEN.has(t.status) && PROJ[t.project] && !isClosed(PROJ[t.project])).sort((a, b) => a.due < b.due ? -1 : a.due > b.due ? 1 : (+a.id.slice(2)) - (+b.id.slice(2)));
+const doneDays = () => new Set(save.activity.filter(a => a.kind === "done").map(a => a.date));
+let weekOffset = 0, selected = null, showClosed = false;
+
+function stats() {
+  const t = today(), days = doneDays();
+  let streak = 0, d = new Date(t);
+  if (!days.has(iso(d))) d = new Date(d.getTime() - DAY);
+  for (let i = 0; i < 400; i++) {
+    if (days.has(iso(d))) streak++;
+    else if (!isWknd(d)) break;
+    d = new Date(d.getTime() - DAY);
+  }
+  const left = save.huntEnds ? Math.max(0, Math.ceil((toDate(save.huntEnds) - t) / DAY)) : null;
+  return {streak, left};
+}
+
+function hero(s) {
+  const t = iso(today()), open = openTickets();
+  const active = save.projects.filter(p => !isClosed(p) && p.status !== "Hired");
+  const over = open.filter(x => x.due < t).length, due = open.filter(x => x.due === t).length;
+  $("who").textContent = `${save.player || "You"} · pipeline`;
+  $("active").textContent = active.length;
+  $("pipeline").innerHTML = save.projects.length
+    ? `<b class="${over ? "red" : ""}">${over} overdue</b> · <b>${due}</b> due today · <b>${open.length}</b> open tickets`
+    : "No jobs on the board yet. Run /job-alert and the best ones land in New.";
+  const n = s => save.projects.filter(p => p.status === s).length;
+  const closed = save.projects.filter(isClosed).length;
+  $("counts").innerHTML = ACTIVE.filter(n).map(s => `<span class="pill ${stCls(s)}">${esc(s)} ${n(s)}</span>`).join("") +
+    (closed ? `<span class="pill st-closed">Closed ${closed}</span>` : "");
+  $("hunt").textContent = save.lookingFor || ""; $("hunt").hidden = !save.lookingFor;
+  $("streak").textContent = s.streak;
+  const mon = mondayOf(today()), days = doneDays(), first = [...days].sort()[0] || t;
+  $("dots").innerHTML = ["M","T","W","T","F","S","S"].map(x => `<small>${x}</small>`).join("") +
+    [...Array(7)].map((_, i) => {
+      const k = iso(new Date(mon.getTime() + i*DAY)), has = days.has(k), w = i > 4;
+      let cls = "";
+      if (has) cls = k === t ? "today" : "on"; else if (w) cls = "off"; else if (k < t && k >= first) cls = "miss";
+      return `<span class="dot ${cls}">${has ? '<svg><use href="#i-check"/></svg>' : (w ? "off" : "·")}</span>`;
+    }).join("");
+}
+
+function projLink(p) { return `<button type="button" data-p="${esc(p.id)}">${esc(p.company)} — ${esc(p.role)}</button>`; }
+
+function dueView() {
+  const t = iso(today()), end = iso(new Date(today().getTime() + 7*DAY)), open = openTickets();
+  $("todaydate").textContent = toDate(t).toLocaleDateString("en-GB", {weekday:"long", day:"numeric", month:"long"});
+  const groups = [
+    ["Overdue", open.filter(x => x.due < t), true],
+    ["Due today", open.filter(x => x.due === t), false],
+    ["Next 7 days", open.filter(x => x.due > t && x.due <= end), false]
+  ];
+  if (!groups.some(g => g[1].length)) { $("due").innerHTML = '<p class="empty">Nothing due. Run /job-alert to find new jobs, or tell Claude what you did.</p>'; return; }
+  $("due").innerHTML = groups.filter(g => g[1].length).map(([h, rows, red]) => `<div><h3 class="${red ? "red" : ""}">${h} · ${rows.length}</h3><ul class="tl">${rows.map(x => {
+    const p = PROJ[x.project];
+    return `<li class="${red ? "late" : ""}"><span class="d">${fmt(x.due)}</span><span class="w"><b>${esc(x.title)}${x.status === "In progress" ? " · in progress" : ""}</b>${projLink(p)}</span>${x.skill ? `<span class="skill">${esc(x.skill)}</span>` : "<span></span>"}</li>`;
+  }).join("")}</ul></div>`).join("");
+}
+
+function card(p) {
+  const t = iso(today()), mine = save.tickets.filter(x => x.project === p.id);
+  const open = mine.filter(x => OPEN.has(x.status)), counted = mine.filter(x => x.status !== "Skipped");
+  const nx = isClosed(p) ? null : open.slice().sort((a, b) => a.due < b.due ? -1 : 1)[0];
+  const facts = [p.match !== null && p.match !== "" && p.match !== undefined ? `${p.match}/100` : "", p.contract || "", isClosed(p) ? p.status : `${open.length}/${counted.length} open`].filter(Boolean);
+  const url = safeUrl(p.url);
+  return `<div class="pc ${selected === p.id ? "sel" : ""}" role="button" tabindex="0" data-p="${esc(p.id)}" aria-label="${esc(p.company + " — " + p.role)}">
+    <span><small>${esc(p.company)}</small><b>${esc(p.role)}</b></span>
+    <span class="facts">${facts.map(f => `<span>${esc(f)}</span>`).join("")}</span>
+    ${nx ? `<span class="nx ${nx.due < t ? "late" : ""}">Next: ${esc(nx.title)} · ${fmt(nx.due)}</span>` : (isClosed(p) && p.closedReason ? `<span class="nx">${esc(p.closedReason)}</span>` : "")}
+    ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Posting ↗</a>` : ""}
+  </div>`;
+}
+
+function board() {
+  const byMatch = (a, b) => (b.match || 0) - (a.match || 0);
+  const cols = ACTIVE.map(s => {
+    const ps = save.projects.filter(p => p.status === s).sort(byMatch);
+    return `<div class="col"><div class="col-h"><b>${esc(s)}</b><span>${ps.length}</span></div>${ps.length ? ps.map(card).join("") : '<span class="none">—</span>'}</div>`;
+  });
+  const closed = save.projects.filter(isClosed).sort((a, b) => (b.history.at(-1).date > a.history.at(-1).date ? 1 : -1));
+  cols.push(`<div class="col"><div class="col-h"><b>Closed</b><span>${closed.length}</span></div>${closed.length ? `<button class="linkbtn" id="toggle-closed" aria-expanded="${showClosed}">${showClosed ? "Hide" : "Show"} closed</button>${showClosed ? closed.map(card).join("") : ""}` : '<span class="none">—</span>'}</div>`);
+  $("board").innerHTML = cols.join("");
+}
+
+function detail() {
+  const el = $("detail"), p = selected && PROJ[selected];
+  if (!p) { el.hidden = true; el.innerHTML = ""; return; }
+  const t = iso(today()), url = safeUrl(p.url);
+  const facts = [
+    [p.match !== null && p.match !== undefined && p.match !== "" ? `Match ${p.match}/100` : ""],
+    [p.ghost ? "Ghost risk: " + p.ghost : "", /high/i.test(p.ghost || "")],
+    [p.colombia ? "Colombia: " + p.colombia : ""], [p.contract || ""], [p.english ? "English: " + p.english : ""],
+    [p.pay ? "Pay: " + p.pay : ""], [p.posted ? "Posted " + fmt(p.posted) : ""], [p.alertDate ? "Alert " + fmt(p.alertDate) : ""],
+    [p.applied ? "Applied " + fmt(p.applied) : ""], [p.closedReason ? "Reason: " + p.closedReason : "", true]
+  ].filter(f => f[0]).map(([f, w]) => `<span${w ? ' class="warn"' : ""}>${esc(f)}</span>`).join("");
+  const rows = save.tickets.filter(x => x.project === p.id).map(x => {
+    const c = x.contact, late = OPEN.has(x.status) && x.due < t && !isClosed(p);
+    const addr = c && c.address ? (safeUrl(c.address) ? `<a href="${esc(c.address)}" target="_blank" rel="noopener noreferrer">${esc(c.address)}</a>` : esc(c.address)) : "";
+    return `<tr><td class="num">${esc(x.id)}</td><td><b>${esc(x.title)}</b>${x.note ? `<small>${esc(x.note)}</small>` : ""}</td><td><span class="pill ${tsCls(x.status)}">${esc(x.status)}</span></td><td class="num ${late ? "late" : ""}">${fmt(x.due)}</td><td class="num">${x.done ? fmt(x.done) : "–"}</td><td>${x.skill ? `<span class="skill">${esc(x.skill)}</span>` : ""}</td><td>${c ? `${esc(c.name)}<small>${esc([c.role, c.channel].filter(Boolean).join(" · "))}</small><small>${addr}</small>` : ""}</td></tr>`;
+  }).join("");
+  el.innerHTML = `<div class="dh2"><h2>${esc(p.role)}<small>${esc(p.company)} · <span class="pill ${stCls(p.status)}">${esc(p.status)}</span></small></h2><button class="linkbtn" id="close-detail">Close</button></div>
+    <div class="facts2">${facts}</div>
+    ${p.why ? `<p><b>Why:</b> ${esc(p.why)}</p>` : ""}${p.watch ? `<p><b>Watch out:</b> ${esc(p.watch)}</p>` : ""}${p.notes ? `<p><b>Notes:</b> ${esc(p.notes)}</p>` : ""}
+    <div>${url ? `<a class="golink" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Open the posting →</a>` : '<span class="empty">No link</span>'}</div>
+    <div class="table-wrap"><table><thead><tr><th>ID</th><th>Ticket</th><th>Status</th><th>Due</th><th>Done</th><th>Skill</th><th>Contact</th></tr></thead><tbody>${rows || '<tr><td colspan="7" class="empty">No tickets.</td></tr>'}</tbody></table></div>
+    <div><span class="eyebrow">Status history</span><ul class="hist">${(p.history || []).map(h => `<li><span class="pill ${stCls(h.status)}">${esc(h.status)}</span>${fmt(h.date)}</li>`).join("")}</ul></div>
+    <p>Folder: <code>my-data/jobs/${esc(p.id)}/</code></p>`;
+  el.hidden = false;
+}
+
+function calendar() {
+  const mon = new Date(mondayOf(today()).getTime() + 7 * weekOffset * DAY), t = iso(today());
+  const days = [...Array(7)].map((_, i) => new Date(mon.getTime() + i*DAY));
+  const f = d => d.toLocaleDateString("en-GB", {day:"numeric", month:"short"});
+  $("wk").textContent = `${f(days[0])} – ${f(days[6])}`;
+  $("nextwk").disabled = weekOffset >= 0;
+  const done = save.activity.filter(a => a.kind === "done");
+  const first = done.length ? done.map(a => a.date).sort()[0] : t;
+  $("prev").disabled = mon <= mondayOf(toDate(first));
+  $("cal").innerHTML = days.map(d => {
+    const k = iso(d), ev = done.filter(a => a.date === k), w = isWknd(d);
+    const label = ev.length ? `${ev.length} done` : (k > t || !done.length || k < first ? "" : (w ? "Day off" : "Missed"));
+    return `<div class="day ${k === t ? "today" : ""} ${k > t ? "future" : ""} ${w && !ev.length ? "wknd" : ""}">
+      <div class="dh"><b>${d.toLocaleDateString("en-GB", {weekday:"short"}).toUpperCase()}</b><span>${d.getDate()}</span></div>
+      <div class="chips">${ev.map(a => { const g = GROUP_OF[(TICK[a.ticket] || {}).type] || GROUPS.at(-1); const p = PROJ[a.project];
+        return `<span class="chip" style="background:${g[2]}" title="${esc(a.text + (p ? " · " + p.company : ""))}"><svg><use href="#i-check"/></svg></span>`; }).join("")}</div>
+      <div class="dp ${ev.length ? "" : "z"}">${label}</div>
+    </div>`;
+  }).join("");
+  $("key").innerHTML = GROUPS.map(g => `<span><i style="background:${g[2]}"></i>${g[1]}</span>`).join("");
+}
+
+function feed() {
+  const KIND = {done: "Done", skip: "Skipped", status: "Status", project: "New job", ticket: "New ticket"};
+  const rows = save.activity.map((a, i) => [a, i]).sort((x, y) => x[0].date === y[0].date ? y[1] - x[1] : (x[0].date < y[0].date ? 1 : -1)).slice(0, 60);
+  $("feed").innerHTML = rows.length ? rows.map(([a]) => {
+    const p = PROJ[a.project], g = a.kind === "done" ? (GROUP_OF[(TICK[a.ticket] || {}).type] || GROUPS.at(-1)) : null;
+    const col = g ? g[2] : (a.kind === "status" ? "var(--ink)" : "var(--line)");
+    return `<li><i style="background:${col}"></i><span><span class="w">${esc(a.text)}</span><span class="t">${fmt(a.date)}${p ? " · " + esc(p.company) + " — " + esc(p.role) : ""}</span></span><span class="k ${a.kind === "done" ? "done" : ""}">${KIND[a.kind] || esc(a.kind)}</span></li>`;
+  }).join("") : '<li><span></span><span class="empty">Nothing yet. Completed tickets and status changes show up here.</span><span></span></li>';
+}
+
+function select(id) {
+  selected = id && PROJ[id] ? id : null;
+  const h = selected ? "#p=" + encodeURIComponent(selected) : "";
+  if (location.hash !== h) history.replaceState(null, "", h || location.pathname + location.search);
+  board(); detail();
+  if (selected) $("detail").scrollIntoView({behavior: "smooth", block: "start"});
+}
+
+function render() {
+  const s = stats();
+  $("daysleft").textContent = s.left === null ? "" : `${s.left} days left`;
+  hero(s); dueView(); board(); detail(); calendar(); feed();
+}
+
+document.addEventListener("click", e => {
+  if (e.target.closest("a")) return;
+  if (e.target.closest("#toggle-closed")) { showClosed = !showClosed; board(); return; }
+  if (e.target.closest("#close-detail")) { select(null); return; }
+  const el = e.target.closest("[data-p]");
+  if (el) select(el.dataset.p === selected && el.classList.contains("pc") ? null : el.dataset.p);
+});
+document.addEventListener("keydown", e => {
+  const el = e.target.closest && e.target.closest(".pc[data-p]");
+  if (el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(el.dataset.p === selected ? null : el.dataset.p); }
+});
+$("prev").addEventListener("click", () => { weekOffset--; calendar(); });
+$("nextwk").addEventListener("click", () => { if (weekOffset < 0) { weekOffset++; calendar(); } });
+$("copy").addEventListener("click", () => {
+  const code = "JOBHUNT-SAVE " + JSON.stringify(save), b = $("copy");
+  const done = () => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy save code", 1600); };
+  const fallback = () => {
+    const t = $("copy-fallback"); t.value = code; t.style.left = "0"; t.select();
+    try { document.execCommand("copy"); done(); } catch (e) { b.textContent = "Select and copy"; }
+    t.style.left = "-9999px";
+  };
+  if (navigator.clipboard) navigator.clipboard.writeText(code).then(done).catch(fallback); else fallback();
+});
+const fromHash = () => { const m = location.hash.match(/^#p=(.+)$/); return m ? decodeURIComponent(m[1]) : null; };
+selected = fromHash() && PROJ[fromHash()] ? fromHash() : null;
+addEventListener("hashchange", () => select(fromHash()));
+render();
+</script>
+</body>
+</html>
